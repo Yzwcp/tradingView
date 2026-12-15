@@ -1,0 +1,17 @@
+{
+  "source": "mt5",
+  "host": "127.0.0.1",
+  "port": 8899,
+  "terminal_path": "C:/Program Files/MetaTrader 5/terminal64.exe",
+  "server_utc_offset_s": 0,
+  "poll_quote_ms": 250,
+  "poll_bars_ms": 1000,
+  "aliases": {
+    "NAS100": "USTEC",
+    "SPX500": "US500",
+    "EURUSDm": "EURUSD",
+    "XAUUSDm": "XAUUSD",
+    "USTECm": "USTEC",
+    "US500m": "US500"
+  }
+}
